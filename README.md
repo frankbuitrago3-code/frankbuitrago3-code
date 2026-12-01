@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy smartbyte 👋</h1>
+<h1 align="center">Hola 👋</h1>
 
 <p align="center">
   <b>Desarrollador web full stack</b> · React · Next.js · TypeScript · Python<br>
@@ -9,6 +9,8 @@
 ---
 
 ### 🚀 Proyectos destacados
+
+<sub>Los sistemas de gestión son proyectos comerciales: su código es privado. Chamo Entregas tiene un caso de estudio público.</sub>
 
 <table>
   <tr>
@@ -24,7 +26,7 @@
       <a href="https://github.com/frankbuitrago3-code/chamo-entregas-showcase">Ver caso de estudio →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/frankbuitrago3-code/sistema-ventas">❄ Sistema de Ventas e Inventario</a></h3>
+      <h3>❄ Sistema de Ventas e Inventario</h3>
       <p>Punto de venta web para una tienda de refrigeración: ventas con control de stock en transacciones, panel con indicadores, reportes con exportación CSV, roles y protección CSRF. <b>24 pruebas automáticas</b> con CI.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -32,12 +34,12 @@
         <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
         <img src="https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white" alt="pytest">
       </p>
-      <a href="https://github.com/frankbuitrago3-code/sistema-ventas">Ver repositorio →</a>
+      <sub>🔒 Proyecto comercial · código privado</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/frankbuitrago3-code/agenda-citas">✂ Agenda de Citas Online</a></h3>
+      <h3>✂ Agenda de Citas Online</h3>
       <p>Reservas online para barberías, salones y consultorios: disponibilidad en tiempo real, <b>sin citas dobles</b> gracias a transacciones, panel de agenda por profesional, horarios y días libres, y recordatorios por WhatsApp. <b>33 pruebas</b> con CI.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
@@ -45,10 +47,10 @@
         <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
         <img src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white" alt="Vitest">
       </p>
-      <a href="https://github.com/frankbuitrago3-code/agenda-citas">Ver repositorio →</a>
+      <sub>🔒 Proyecto comercial · código privado</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/frankbuitrago3-code/facturacion-pymes">🧾 Facturación y Cotizaciones</a></h3>
+      <h3>🧾 Facturación y Cotizaciones</h3>
       <p>Cotizaciones que se convierten en facturas, <b>numeración correlativa sin huecos</b>, PDF, cobros parciales, estado de cuenta por cliente, facturas vencidas y libro de ventas en CSV. <b>36 pruebas</b> con CI.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -56,12 +58,12 @@
         <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
         <img src="https://img.shields.io/badge/PDF-EC1C24?logo=adobeacrobatreader&logoColor=white" alt="PDF">
       </p>
-      <a href="https://github.com/frankbuitrago3-code/facturacion-pymes">Ver repositorio →</a>
+      <sub>🔒 Proyecto comercial · código privado</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/frankbuitrago3-code/crm-pymes">📈 CRM de Ventas</a></h3>
+      <h3>📈 CRM de Ventas</h3>
       <p>Embudo de ventas <b>Kanban con arrastrar y soltar</b>, contactos con historial, tareas de seguimiento, previsión ponderada y permisos por vendedor. API en Express con <b>22 pruebas</b> y CI.</p>
       <p>
         <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
@@ -69,10 +71,10 @@
         <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express">
         <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
       </p>
-      <a href="https://github.com/frankbuitrago3-code/crm-pymes">Ver repositorio →</a>
+      <sub>🔒 Proyecto comercial · código privado</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/frankbuitrago3-code/control-asistencia">⏱ Control de Asistencia</a></h3>
+      <h3>⏱ Control de Asistencia</h3>
       <p>Kiosco de fichaje con PIN para tablet, quién está trabajando en tiempo real, horas extra, tardanzas, turnos de noche, ausencias y <b>reporte de nómina en Excel</b>. API REST documentada con OpenAPI. <b>29 pruebas</b> con CI.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -80,7 +82,7 @@
         <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
         <img src="https://img.shields.io/badge/OpenAPI-6BA539?logo=openapiinitiative&logoColor=white" alt="OpenAPI">
       </p>
-      <a href="https://github.com/frankbuitrago3-code/control-asistencia">Ver repositorio →</a>
+      <sub>🔒 Proyecto comercial · código privado</sub>
     </td>
   </tr>
 </table>
